@@ -104,6 +104,10 @@
     -  การเพิ่ม Docker  Token และ Username ใน GitHub Secrets ในการใช้งาน Docker Hub
     -  การเรียนรู้วิธี CD อัตโนมัติโดยการใช้ AWS Key ต่างๆมาช่วยในการสร้าง Instance ใน Github Action
 
+## 🧠 PDF File Project
+[PDF File Project](https://docs.google.com/document/d/1hslqd2ZgwYJqO5460PBcwYhocFs6V-pc5ViS4HbyLK4/edit?usp=sharing)
+## 🧠 Peer Review Project
+[Peer Review Project](https://docs.google.com/document/d/1HKWqTXVxcNe-lKnDErhLeeGfs_wSX1oendjG9KAxVRc/edit?usp=sharing)
 
 ----------
 
